@@ -1,5 +1,9 @@
 # Stellar Typescript Wallet Key Manager SDK [![npm version](https://badge.fury.io/js/@stellar%2Ftypescript-wallet-sdk-km.svg)](https://badge.fury.io/js/@stellar%2Ftypescript-wallet-sdk-km)
 
+> [!WARNING]
+> **This package is deprecated and will no longer be maintained after
+> 2027-01-01.** No further releases are planned.
+
 The Typescript Wallet Key Manager SDK is a library that allows developers to use
 key managing functionality in their wallet applications. It works in conjuction
 with the main

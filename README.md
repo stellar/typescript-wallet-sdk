@@ -1,5 +1,9 @@
 # Typescript Wallet SDK Monorepo
 
+> [!WARNING]
+> **The Typescript Wallet SDK packages are deprecated and will no longer be
+> maintained after 2027-01-01.** No further releases are planned.
+
 Typescript Wallet SDK is a library that allows developers to build wallet
 applications on the Stellar network faster. To jump right into how the main
 typescript-wallet-sdk module works you can

@@ -1,5 +1,9 @@
 # Stellar Typescript Wallet SDK [![npm version](https://badge.fury.io/js/@stellar%2Ftypescript-wallet-sdk.svg)](https://badge.fury.io/js/@stellar%2Ftypescript-wallet-sdk)
 
+> [!WARNING]
+> **This package is deprecated and will no longer be maintained after
+> 2027-01-01.** No further releases are planned.
+
 Typescript Wallet SDK is a library that allows developers to build wallet
 applications on the Stellar network faster. It utilizes
 [Javascript Stellar SDK](https://github.com/stellar/js-stellar-sdk) to

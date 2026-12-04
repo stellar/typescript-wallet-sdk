@@ -1,5 +1,9 @@
 # Stellar Typescript Wallet Soroban SDK [![npm version](https://badge.fury.io/js/@stellar%2Ftypescript-wallet-sdk-soroban.svg)](https://badge.fury.io/js/@stellar%2Ftypescript-wallet-sdk-soroban)
 
+> [!WARNING]
+> **This package is deprecated and will no longer be maintained after
+> 2027-01-01.** No further releases are planned.
+
 The Typescript Wallet Soroban SDK is a work-in-progress library that (currently)
 allows developers to use soroban helpers in their wallet applications. It works
 in conjuction with the main
